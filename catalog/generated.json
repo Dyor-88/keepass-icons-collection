@@ -1,0 +1,3366 @@
+[
+  {
+    "kind": "brands",
+    "slug": "acer",
+    "title": "Acer",
+    "category": "hardware",
+    "source": "https://www.acer.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "airtable",
+    "title": "Airtable",
+    "category": "business-software",
+    "source": "https://airtable.com/newsroom",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "alibabacloud",
+    "title": "Alibaba Cloud",
+    "category": "infrastructure",
+    "source": "https://www.alibabagroup.com/en/ir/reports",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "almalinux",
+    "title": "AlmaLinux",
+    "category": "server-storage",
+    "source": "https://almalinux.org",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "amd",
+    "title": "AMD",
+    "category": "server-storage",
+    "source": "https://www.amd.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "android",
+    "title": "Android",
+    "category": "development",
+    "source": "https://partnermarketinghub.withgoogle.com/brands/android/visual-identity/visual-identity/logo-lock-ups",
+    "license": {
+      "type": "CC-BY-3.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "angular",
+    "title": "Angular",
+    "category": "development",
+    "source": "https://angular.dev/press-kit",
+    "license": {
+      "type": "CC-BY-4.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "ansible",
+    "title": "Ansible",
+    "category": "software",
+    "source": "https://www.ansible.com/logos",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "anydesk",
+    "title": "AnyDesk",
+    "category": "software",
+    "source": "https://anydesk.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "apache",
+    "title": "Apache",
+    "category": "software",
+    "source": "https://www.apache.org/foundation/press/kit",
+    "license": {
+      "type": "Apache-2.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "apacheairflow",
+    "title": "Apache Airflow",
+    "category": "infrastructure",
+    "source": "https://apache.org/logos",
+    "license": {
+      "type": "Apache-2.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "apacheant",
+    "title": "Apache Ant",
+    "category": "development",
+    "source": "https://apache.org/logos",
+    "license": {
+      "type": "Apache-2.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "apachecassandra",
+    "title": "Apache Cassandra",
+    "category": "infrastructure",
+    "source": "https://www.apache.org/logos",
+    "license": {
+      "type": "Apache-2.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "apachecloudstack",
+    "title": "Apache CloudStack",
+    "category": "infrastructure",
+    "source": "https://apache.org/logos",
+    "license": {
+      "type": "Apache-2.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "apachecordova",
+    "title": "Apache Cordova",
+    "category": "development",
+    "source": "https://cordova.apache.org/artwork",
+    "license": {
+      "type": "Apache-2.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "apachecouchdb",
+    "title": "Apache CouchDB",
+    "category": "infrastructure",
+    "source": "https://apache.org/logos",
+    "license": {
+      "type": "Apache-2.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "apacheflink",
+    "title": "Apache Flink",
+    "category": "infrastructure",
+    "source": "https://apache.org/logos",
+    "license": {
+      "type": "Apache-2.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "apachegroovy",
+    "title": "Apache Groovy",
+    "category": "development",
+    "source": "https://apache.org/logos",
+    "license": {
+      "type": "Apache-2.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "apachehadoop",
+    "title": "Apache Hadoop",
+    "category": "infrastructure",
+    "source": "https://apache.org/logos",
+    "license": {
+      "type": "Apache-2.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "apachehive",
+    "title": "Apache Hive",
+    "category": "infrastructure",
+    "source": "https://apache.org/logos",
+    "license": {
+      "type": "Apache-2.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "apachekafka",
+    "title": "Apache Kafka",
+    "category": "development",
+    "source": "https://apache.org/logos",
+    "license": {
+      "type": "Apache-2.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "apachemaven",
+    "title": "Apache Maven",
+    "category": "development",
+    "source": "https://apache.org/logos",
+    "license": {
+      "type": "Apache-2.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "apachespark",
+    "title": "Apache Spark",
+    "category": "infrastructure",
+    "source": "https://apache.org/logos",
+    "license": {
+      "type": "Apache-2.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "apachetomcat",
+    "title": "Apache Tomcat",
+    "category": "development",
+    "source": "https://apache.org/logos",
+    "license": {
+      "type": "Apache-2.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "apple",
+    "title": "Apple",
+    "category": "hardware",
+    "source": "https://www.apple.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "appwrite",
+    "title": "Appwrite",
+    "category": "development",
+    "source": "https://appwrite.io/assets",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "archlinux",
+    "title": "Arch Linux",
+    "category": "server-storage",
+    "source": "https://www.archlinux.org/art",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "arduino",
+    "title": "Arduino",
+    "category": "development",
+    "source": "https://www.arduino.cc",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "argo",
+    "title": "Argo",
+    "category": "infrastructure",
+    "source": "https://github.com/cncf/artwork/blob/c2e619cdf85e8bac090ceca7c0834c5cfedf9426/projects/argo/icon/black/argo-icon-black.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "asana",
+    "title": "Asana",
+    "category": "business-software",
+    "source": "https://asana.com/brand",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "astro",
+    "title": "Astro",
+    "category": "development",
+    "source": "https://astro.build/press",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "asus",
+    "title": "ASUS",
+    "category": "hardware",
+    "source": "https://www.asus.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "autodesk",
+    "title": "Autodesk",
+    "category": "business-software",
+    "source": "https://brand.autodesk.com/brand-system/logo",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "babel",
+    "title": "Babel",
+    "category": "development",
+    "source": "https://github.com/babel/website/blob/93330158b6ecca1ab88d3be8dbf661f5c2da6c76/website/static/img/babel-black.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "backblaze",
+    "title": "Backblaze",
+    "category": "cloud",
+    "source": "https://www.backblaze.com/company/news.html",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "basecamp",
+    "title": "Basecamp",
+    "category": "business-software",
+    "source": "https://basecamp.com/about/press",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "biome",
+    "title": "Biome",
+    "category": "development",
+    "source": "https://github.com/biomejs/resources/blob/551f36498dfe34b24bc7755fcdd0fa501b757cf4/svg/icon-light-mono.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "bitbucket",
+    "title": "Bitbucket",
+    "category": "infrastructure",
+    "source": "https://atlassian.design/resources/logo-library",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "bitwarden",
+    "title": "Bitwarden",
+    "category": "security",
+    "source": "https://bitwarden.com/brand",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "blender",
+    "title": "Blender",
+    "category": "business-software",
+    "source": "https://www.blender.org/about/logo",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "bootstrap",
+    "title": "Bootstrap",
+    "category": "development",
+    "source": "https://getbootstrap.com/docs/5.3/about/brand",
+    "license": {
+      "type": "MIT"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "box",
+    "title": "Box",
+    "category": "cloud",
+    "source": "https://www.box.com/en-gb/about-us/press",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "buildkite",
+    "title": "Buildkite",
+    "category": "infrastructure",
+    "source": "https://buildkite.com/brand-assets",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "bun",
+    "title": "Bun",
+    "category": "development",
+    "source": "https://bun.sh/press-kit",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "c",
+    "title": "C",
+    "category": "development",
+    "source": "https://commons.wikimedia.org/wiki/File:The_C_Programming_Language_logo.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "caddy",
+    "title": "Caddy",
+    "category": "software",
+    "source": "https://caddyserver.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "ceph",
+    "title": "Ceph",
+    "category": "server-storage",
+    "source": "https://github.com/ceph/ceph/blob/b106a03dcddaee80493825e85bc5e399ab4d8746/src/pybind/mgr/dashboard/frontend/src/assets/Ceph_Logo.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "circleci",
+    "title": "CircleCI",
+    "category": "infrastructure",
+    "source": "https://circleci.com/press",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "cisco",
+    "title": "Cisco",
+    "category": "network",
+    "source": "https://www.cisco.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "citrix",
+    "title": "Citrix",
+    "category": "business-software",
+    "source": "https://brand.citrix.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "clickhouse",
+    "title": "ClickHouse",
+    "category": "infrastructure",
+    "source": "https://github.com/ClickHouse/ClickHouse/blob/12bd453a43819176d25ecf247033f6cb1af54beb/website/images/logo-clickhouse.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "cloudflare",
+    "title": "Cloudflare",
+    "category": "network",
+    "source": "https://www.cloudflare.com/logo/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "cloudflarepages",
+    "title": "Cloudflare Pages",
+    "category": "infrastructure",
+    "source": "https://pages.cloudflare.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "cloudinary",
+    "title": "Cloudinary",
+    "category": "cloud",
+    "source": "https://cloudinary.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "cloudsmith",
+    "title": "Cloudsmith",
+    "category": "infrastructure",
+    "source": "https://cloudsmith.com/company/brand/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "cmake",
+    "title": "CMake",
+    "category": "development",
+    "source": "https://www.kitware.com/platforms/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "codeberg",
+    "title": "Codeberg",
+    "category": "development",
+    "source": "https://codeberg.org/Codeberg/Design/src/commit/ac514aa9aaa2457d4af3c3e13df3ab136d22a49a/logo/special/codeberg-logo_special_fake-transaprency.svg",
+    "license": {
+      "type": "CC0-1.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "composer",
+    "title": "Composer",
+    "category": "development",
+    "source": "https://getcomposer.org",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "cplusplus",
+    "title": "C++",
+    "category": "development",
+    "source": "https://github.com/isocpp/logos/tree/64ef037049f87ac74875dbe72695e59118b52186",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "css",
+    "title": "CSS",
+    "category": "development",
+    "source": "https://github.com/CSS-Next/logo.css/blob/bacc20878227204b283c68a6b935f8279e06b0cd/css.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "curl",
+    "title": "curl",
+    "category": "development",
+    "source": "https://curl.haxx.se/logo/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "dart",
+    "title": "Dart",
+    "category": "development",
+    "source": "https://github.com/dart-lang/site-shared/tree/18458ff440afd3d06f04e5cb871c4c5eda29c9d5/src/_assets/image/dart/logo",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "databricks",
+    "title": "Databricks",
+    "category": "infrastructure",
+    "source": "https://www.databricks.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "datadog",
+    "title": "Datadog",
+    "category": "infrastructure",
+    "source": "https://www.datadoghq.com/about/resources",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "debian",
+    "title": "Debian",
+    "category": "server-storage",
+    "source": "https://www.debian.org/logos",
+    "license": {
+      "type": "CC-BY-SA-3.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "dell",
+    "title": "Dell",
+    "category": "hardware",
+    "source": "https://www.dell.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "deno",
+    "title": "Deno",
+    "category": "development",
+    "source": "https://github.com/denoland/docs/blob/5dee713844c7447f80acd4093caa9d350d80bf36/static/img/logo.svg",
+    "license": {
+      "type": "MIT"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "devdotto",
+    "title": "dev.to",
+    "category": "development",
+    "source": "https://dev.to",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "deviantart",
+    "title": "DeviantArt",
+    "category": "development",
+    "source": "https://help.deviantart.com/21",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "digitalocean",
+    "title": "DigitalOcean",
+    "category": "cloud",
+    "source": "https://www.digitalocean.com/press/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "discord",
+    "title": "Discord",
+    "category": "software",
+    "source": "https://discord.com/branding",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "django",
+    "title": "Django",
+    "category": "development",
+    "source": "https://www.djangoproject.com/community/logos/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "dji",
+    "title": "DJI",
+    "category": "devices-and-iot",
+    "source": "https://www.dji.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "docker",
+    "title": "Docker",
+    "category": "server-storage",
+    "source": "https://www.docker.com/company/newsroom/media-resources/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "docusaurus",
+    "title": "Docusaurus",
+    "category": "development",
+    "source": "https://github.com/facebook/docusaurus/blob/67c40069d1062b5aae530b696e6f66bf9618a696/website/static/img/docusaurus.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "dotnet",
+    "title": ".NET",
+    "category": "development",
+    "source": "https://github.com/dotnet/brand/blob/c7d0f51b8ec59531332d05fb27a5b758a7a3d689/logo/dotnet-logo.svg",
+    "license": {
+      "type": "CC0-1.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "dropbox",
+    "title": "Dropbox",
+    "category": "cloud",
+    "source": "https://www.dropbox.com/branding",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "duckduckgo",
+    "title": "DuckDuckGo",
+    "category": "business-software",
+    "source": "https://github.com/duckduckgo/duckduckgo-privacy-extension/blob/5c6ac8d6a07421adbfb97ee2ff855dd7655f8d71/shared/img/logo-small-grayscale.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "ecovacs",
+    "title": "Ecovacs",
+    "category": "devices-and-iot",
+    "source": "https://www.ecovacs.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "elastic",
+    "title": "Elastic",
+    "category": "infrastructure",
+    "source": "https://www.elastic.co/brand",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "elasticsearch",
+    "title": "Elasticsearch",
+    "category": "infrastructure",
+    "source": "https://www.elastic.co/brand",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "electron",
+    "title": "Electron",
+    "category": "development",
+    "source": "https://www.electronjs.org",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "element",
+    "title": "Element",
+    "category": "business-software",
+    "source": "https://element.io",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "epson",
+    "title": "Epson",
+    "category": "hardware",
+    "source": "https://global.epson.com/IR/library/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "eslint",
+    "title": "ESLint",
+    "category": "development",
+    "source": "https://eslint.org",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "esphome",
+    "title": "ESPHome",
+    "category": "smart-home",
+    "source": "https://github.com/esphome/developers.esphome.io/blob/7c0304aa36536c63c93b1f19ba18969f96df0e08/docs/images/logo.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "expo",
+    "title": "Expo",
+    "category": "development",
+    "source": "https://expo.dev/brand/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "fastapi",
+    "title": "FastAPI",
+    "category": "development",
+    "source": "https://github.com/tiangolo/fastapi/blob/ffb4f77a11f83132b521ba0aac6c95792c19e797/docs/en/docs/img/icon-white.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "fastly",
+    "title": "Fastly",
+    "category": "infrastructure",
+    "source": "https://assets.fastly.com/style-guide/docs/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "fedora",
+    "title": "Fedora",
+    "category": "server-storage",
+    "source": "https://docs.fedoraproject.org/en-US/project/brand/",
+    "license": {
+      "type": "custom",
+      "url": "https://docs.fedoraproject.org/en-US/project/brand/"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "figma",
+    "title": "Figma",
+    "category": "development",
+    "source": "https://www.figma.com/using-the-figma-brand/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "firebase",
+    "title": "Firebase",
+    "category": "development",
+    "source": "https://firebase.google.com/brand-guidelines",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "firefox",
+    "title": "Firefox",
+    "category": "business-software",
+    "source": "https://mozilla.design/firefox/logos-usage/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "flask",
+    "title": "Flask",
+    "category": "development",
+    "source": "https://github.com/pallets/flask/blob/85c5d93cbd049c4bd0679c36fd1ddcae8c37b642/docs/_static/flask-icon.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "flutter",
+    "title": "Flutter",
+    "category": "development",
+    "source": "https://flutter.dev/brand",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "flydotio",
+    "title": "Fly.io",
+    "category": "infrastructure",
+    "source": "https://fly.io/docs/about/brand",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "forgejo",
+    "title": "Forgejo",
+    "category": "software",
+    "source": "https://codeberg.org/forgejo/meta/raw/branch/readme/branding/logo/forgejo-monochrome.svg",
+    "license": {
+      "type": "CC-BY-SA-4.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "fortinet",
+    "title": "Fortinet",
+    "category": "network",
+    "source": "https://www.fortinet.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "freebsd",
+    "title": "FreeBSD",
+    "category": "server-storage",
+    "source": "https://www.freebsdfoundation.org/about/project/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "freecad",
+    "title": "FreeCAD",
+    "category": "business-software",
+    "source": "https://fpa.freecad.org/handbook/process/logo.html",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "fritz",
+    "title": "FRITZ!",
+    "category": "network",
+    "source": "https://fritz.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "garmin",
+    "title": "Garmin",
+    "category": "devices-and-iot",
+    "source": "https://creative.garmin.com/styleguide/logo/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "gatsby",
+    "title": "Gatsby",
+    "category": "development",
+    "source": "https://www.gatsbyjs.com/guidelines/logo",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "gimp",
+    "title": "GIMP",
+    "category": "development",
+    "source": "https://gitlab.gnome.org/GNOME/gimp-data/-/blob/e62f1905dcef7ec831ea6c052bb035eb37eaa69e/images/logo/gimp-logo-unicolor.svg",
+    "license": {
+      "type": "CC-BY-SA-4.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "git",
+    "title": "Git",
+    "category": "software",
+    "source": "https://git-scm.com/community/logos",
+    "license": {
+      "type": "CC-BY-3.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "gitbook",
+    "title": "GitBook",
+    "category": "development",
+    "source": "https://www.gitbook.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "gitea",
+    "title": "Gitea",
+    "category": "software",
+    "source": "https://github.com/go-gitea/gitea/blob/e0c753e770a64cda5e3900aa1da3d7e1f3263c9a/assets/logo.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "github",
+    "title": "GitHub",
+    "category": "software",
+    "source": "https://github.com/logos",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "githubactions",
+    "title": "GitHub Actions",
+    "category": "development",
+    "source": "https://github.com/features/actions",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "githubcopilot",
+    "title": "GitHub Copilot",
+    "category": "development",
+    "source": "https://primer.style/foundations/icons/copilot-24",
+    "license": {
+      "type": "MIT"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "githubpages",
+    "title": "GitHub Pages",
+    "category": "development",
+    "source": "https://pages.github.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "gitlab",
+    "title": "GitLab",
+    "category": "software",
+    "source": "https://about.gitlab.com/press/press-kit/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "gnome",
+    "title": "GNOME",
+    "category": "development",
+    "source": "https://wiki.gnome.org/Engagement/BrandGuidelines",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "gnu",
+    "title": "GNU",
+    "category": "development",
+    "source": "https://gnu.org",
+    "license": {
+      "type": "CC-BY-SA-2.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "goland",
+    "title": "GoLand",
+    "category": "development",
+    "source": "https://www.jetbrains.com/company/brand/#logos-and-icons-jetbrains-logos",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "googlechrome",
+    "title": "Google Chrome",
+    "category": "business-software",
+    "source": "https://www.google.com/chrome",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "googlecloud",
+    "title": "Google Cloud",
+    "category": "cloud",
+    "source": "https://cloud.google.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "googledrive",
+    "title": "Google Drive",
+    "category": "business-software",
+    "source": "https://developers.google.com/drive/web/branding",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "googlehome",
+    "title": "Google Home",
+    "category": "devices-and-iot",
+    "source": "https://home.google.com/welcome/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "googlemeet",
+    "title": "Google Meet",
+    "category": "business-software",
+    "source": "https://about.google/brand-resource-center/logos-list/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "googlephotos",
+    "title": "Google Photos",
+    "category": "business-software",
+    "source": "https://partnermarketinghub.withgoogle.com/brands/google-photos/visual-identity/visual-identity/icon/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "googleplay",
+    "title": "Google Play",
+    "category": "business-software",
+    "source": "https://partnermarketinghub.withgoogle.com/brands/google-play/visual-identity/primary-logos/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "gradle",
+    "title": "Gradle",
+    "category": "development",
+    "source": "https://gradle.com/brand",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "grafana",
+    "title": "Grafana",
+    "category": "software",
+    "source": "https://grafana.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "graphql",
+    "title": "GraphQL",
+    "category": "development",
+    "source": "https://graphql.org/brand",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "graylog",
+    "title": "Graylog",
+    "category": "infrastructure",
+    "source": "https://www.graylog.org",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "gulp",
+    "title": "gulp",
+    "category": "development",
+    "source": "https://github.com/gulpjs/artwork/blob/4e14158817ac88e9a5c02b3b307e6f630fe222fb/gulp-white-text.svg",
+    "license": {
+      "type": "CC0-1.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "hashicorp",
+    "title": "HashiCorp",
+    "category": "security",
+    "source": "https://www.hashicorp.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "helm",
+    "title": "Helm",
+    "category": "infrastructure",
+    "source": "https://helm.sh",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "hetzner",
+    "title": "Hetzner",
+    "category": "cloud",
+    "source": "https://www.hetzner.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "homeassistant",
+    "title": "Home Assistant",
+    "category": "smart-home",
+    "source": "https://github.com/home-assistant/assets/blob/0f69676da79c3881e7dfca6d6c0a5739f88273d8/logo/home-assistant-logo.zip",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "hp",
+    "title": "HP",
+    "category": "hardware",
+    "source": "https://brandcentral.hp.com/us/en/elements/hp-logo.html",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "html5",
+    "title": "HTML5",
+    "category": "development",
+    "source": "https://www.w3.org/html/logo/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "huawei",
+    "title": "Huawei",
+    "category": "devices-and-iot",
+    "source": "https://e.huawei.com/ph/material/partner/0a72728b864949c48b22106454352483",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "hugo",
+    "title": "Hugo",
+    "category": "development",
+    "source": "https://gohugo.io",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "ikea",
+    "title": "IKEA",
+    "category": "smart-home",
+    "source": "https://www.ikea.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "influxdb",
+    "title": "InfluxDB",
+    "category": "software",
+    "source": "https://influxdata.github.io/branding/logo/downloads/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "inkscape",
+    "title": "Inkscape",
+    "category": "business-software",
+    "source": "https://inkscape.org/gallery/=inkscape-branding/inkscape-brand-assets/",
+    "license": {
+      "type": "CC-BY-SA-3.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "intel",
+    "title": "Intel",
+    "category": "server-storage",
+    "source": "https://www.intel.com/content/www/us/en/newsroom/resources/press-kits-intel-overview.html",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "intellijidea",
+    "title": "IntelliJ IDEA",
+    "category": "development",
+    "source": "https://www.jetbrains.com/idea/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "ionic",
+    "title": "Ionic",
+    "category": "development",
+    "source": "https://ionicframework.com/press",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "ionos",
+    "title": "Ionos",
+    "category": "cloud",
+    "source": "https://www.ionos.de",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "irobot",
+    "title": "iRobot",
+    "category": "devices-and-iot",
+    "source": "https://www.irobot.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "javascript",
+    "title": "JavaScript",
+    "category": "development",
+    "source": "https://github.com/voodootikigod/logo.js/blob/1544bdeed6d618a6cfe4f0650d04ab8d9cfa76d9/js.svg",
+    "license": {
+      "type": "MIT"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "jellyfin",
+    "title": "Jellyfin",
+    "category": "software",
+    "source": "https://jellyfin.org/docs/general/contributing/branding.html",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "jenkins",
+    "title": "Jenkins",
+    "category": "infrastructure",
+    "source": "https://get.jenkins.io/art/",
+    "license": {
+      "type": "CC-BY-SA-3.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "jest",
+    "title": "Jest",
+    "category": "development",
+    "source": "https://jestjs.io",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "jira",
+    "title": "Jira",
+    "category": "business-software",
+    "source": "https://atlassian.design/resources/logo-library",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "joplin",
+    "title": "Joplin",
+    "category": "business-software",
+    "source": "https://github.com/laurent22/joplin/blob/45e35576bd8b1bb0ffe958309cc1ab3736cc266b/Assets/JoplinLetter.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "junipernetworks",
+    "title": "Juniper Networks",
+    "category": "network",
+    "source": "https://www.juniper.net/us/en/company/press-center/images/image-library/logos/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "jupyter",
+    "title": "Jupyter",
+    "category": "development",
+    "source": "https://github.com/jupyter/design/blob/80716ee75dd7b2a6ec6abcd89922d020483589b1/logos/Logo%20Mark/logomark-whitebody-whitemoons/logomark-whitebody-whitemoons.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "k3s",
+    "title": "K3s",
+    "category": "infrastructure",
+    "source": "https://k3s.io",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "k6",
+    "title": "k6",
+    "category": "infrastructure",
+    "source": "https://commons.wikimedia.org/wiki/File:K6-logo.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "kaspersky",
+    "title": "Kaspersky",
+    "category": "security",
+    "source": "https://www.kaspersky.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "kde",
+    "title": "KDE",
+    "category": "business-software",
+    "source": "https://kde.org/stuff/clipart",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "keepassxc",
+    "title": "KeePassXC",
+    "category": "security",
+    "source": "https://github.com/keepassxreboot/keepassxc/tree/3fdafc6d25e85050976e0cc645db579086db3f45",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "kibana",
+    "title": "Kibana",
+    "category": "infrastructure",
+    "source": "https://www.elastic.co/brand",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "kotlin",
+    "title": "Kotlin",
+    "category": "development",
+    "source": "https://www.jetbrains.com/company/brand/logos/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "kubernetes",
+    "title": "Kubernetes",
+    "category": "server-storage",
+    "source": "https://github.com/kubernetes/kubernetes/tree/cac53883f4714452f3084a22e4be20d042a9df33/logo",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "kyocera",
+    "title": "Kyocera",
+    "category": "hardware",
+    "source": "https://uk.kyocera.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "laravel",
+    "title": "Laravel",
+    "category": "development",
+    "source": "https://github.com/laravel/art/tree/5a8325b064634b900f25dbb6f1cafd888b2d2211",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "lastpass",
+    "title": "LastPass",
+    "category": "business-software",
+    "source": "https://lastpass.com/press-room/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "latex",
+    "title": "LaTeX",
+    "category": "development",
+    "source": "https://github.com/latex3/branding/tree/9def6b5f6075567d62b67424e11dbe6d4d5245b4",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "lenovo",
+    "title": "Lenovo",
+    "category": "hardware",
+    "source": "https://news.lenovo.com/press-kits/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "letsencrypt",
+    "title": "Let's Encrypt",
+    "category": "security",
+    "source": "https://letsencrypt.org/trademarks/",
+    "license": {
+      "type": "CC-BY-NC-4.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "lg",
+    "title": "LG",
+    "category": "devices-and-iot",
+    "source": "https://www.lg.com/global/our-brand/brand-expression/elements/logo/index.jsp",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "libreoffice",
+    "title": "LibreOffice",
+    "category": "business-software",
+    "source": "https://wiki.documentfoundation.org/Marketing/Branding",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "linear",
+    "title": "Linear",
+    "category": "business-software",
+    "source": "https://linear.app",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "linux",
+    "title": "Linux",
+    "category": "server-storage",
+    "source": "https://www.linuxfoundation.org/the-linux-mark/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "linuxcontainers",
+    "title": "Linux Containers",
+    "category": "infrastructure",
+    "source": "https://github.com/lxc/linuxcontainers.org/blob/29d3299ddf8718099b6de1464570fbbadbaabecb/static/img/containers.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "logmein",
+    "title": "LogMeIn",
+    "category": "business-software",
+    "source": "https://www.logmein.com/legal/trademark",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "logstash",
+    "title": "Logstash",
+    "category": "infrastructure",
+    "source": "https://www.elastic.co/brand",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "lua",
+    "title": "Lua",
+    "category": "development",
+    "source": "https://www.lua.org/images/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "malwarebytes",
+    "title": "Malwarebytes",
+    "category": "security",
+    "source": "https://www.malwarebytes.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "mariadb",
+    "title": "MariaDB",
+    "category": "software",
+    "source": "https://mariadb.com/about-us/logos/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "markdown",
+    "title": "Markdown",
+    "category": "development",
+    "source": "https://github.com/dcurtis/markdown-mark/tree/360a3657fef7f6ad0b303296a95ad52985caa0d3",
+    "license": {
+      "type": "CC0-1.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "mastodon",
+    "title": "Mastodon",
+    "category": "development",
+    "source": "https://github.com/mastodon/mastodon/blob/7ccf7a73f1c47a8c03712c39f7c591e837cf6d08/app/javascript/images/logo-symbol-icon.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "matrix",
+    "title": "Matrix",
+    "category": "business-software",
+    "source": "https://matrix.org",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "mattermost",
+    "title": "Mattermost",
+    "category": "business-software",
+    "source": "https://www.mattermost.org/brand-guidelines/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "mdbook",
+    "title": "mdBook",
+    "category": "development",
+    "source": "https://github.com/rust-lang/mdBook/blob/cdfa5ad9909e2cba8390688f3f0686fb70cb4bef/src/theme/favicon.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "mikrotik",
+    "title": "MikroTik",
+    "category": "network",
+    "source": "https://mikrotik.com/aboutus",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "minio",
+    "title": "MinIO",
+    "category": "server-storage",
+    "source": "https://min.io",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "mongodb",
+    "title": "MongoDB",
+    "category": "software",
+    "source": "https://www.mongodb.com/pressroom",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "mqtt",
+    "title": "MQTT",
+    "category": "smart-home",
+    "source": "https://mqtt.org",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "mysql",
+    "title": "MySQL",
+    "category": "software",
+    "source": "https://www.mysql.com/about/legal/logos.html",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "neovim",
+    "title": "Neovim",
+    "category": "development",
+    "source": "https://neovim.io",
+    "license": {
+      "type": "CC-BY-SA-3.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "nestjs",
+    "title": "NestJS",
+    "category": "development",
+    "source": "https://nestjs.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "netgear",
+    "title": "NETGEAR",
+    "category": "network",
+    "source": "https://www.powershift.netgear.de/images/powershift/collateral/logos-visio-icons/brandguideline_partner_2018.pdf",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "netlify",
+    "title": "Netlify",
+    "category": "infrastructure",
+    "source": "https://www.netlify.com/about/#brand-assets",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "newrelic",
+    "title": "New Relic",
+    "category": "infrastructure",
+    "source": "https://newrelic.com/about/media-assets",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "nextcloud",
+    "title": "Nextcloud",
+    "category": "server-storage",
+    "source": "https://nextcloud.com/press/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "nextdotjs",
+    "title": "Next.js",
+    "category": "development",
+    "source": "https://vercel.com/design/brands#next-js",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "nginx",
+    "title": "NGINX",
+    "category": "software",
+    "source": "https://www.nginx.com/press/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "nodered",
+    "title": "Node-RED",
+    "category": "smart-home",
+    "source": "https://nodered.org/about/resources/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "notion",
+    "title": "Notion",
+    "category": "software",
+    "source": "https://www.notion.so",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "npm",
+    "title": "npm",
+    "category": "development",
+    "source": "https://www.npmjs.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "nuget",
+    "title": "NuGet",
+    "category": "development",
+    "source": "https://github.com/NuGet/Media/blob/89f7c87245e52e8ce91d94c0a47f44c6576e3a0d/Images/MainLogo/Vector/nuget.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "nuxt",
+    "title": "Nuxt",
+    "category": "development",
+    "source": "https://nuxt.com/design-kit",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "nvidia",
+    "title": "NVIDIA",
+    "category": "server-storage",
+    "source": "https://www.nvidia.com/en-us",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "obsidian",
+    "title": "Obsidian",
+    "category": "software",
+    "source": "https://obsidian.md",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "okta",
+    "title": "Okta",
+    "category": "business-software",
+    "source": "https://www.okta.com/press-room/media-assets/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "onlyoffice",
+    "title": "ONLYOFFICE",
+    "category": "business-software",
+    "source": "https://www.onlyoffice.com/en/press-downloads.aspx",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "opencv",
+    "title": "OpenCV",
+    "category": "development",
+    "source": "https://opencv.org/resources/media-kit/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "openhab",
+    "title": "openHAB",
+    "category": "smart-home",
+    "source": "https://www.openhab.org/artwork.html",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "openjdk",
+    "title": "OpenJDK",
+    "category": "development",
+    "source": "https://hg.openjdk.java.net/duke/duke/file/ca00f100dafc/vector/Agent.svg",
+    "license": {
+      "type": "BSD-3-Clause"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "opensourceinitiative",
+    "title": "Open Source Initiative",
+    "category": "development",
+    "source": "https://opensource.org/logo-usage-guidelines",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "openstack",
+    "title": "OpenStack",
+    "category": "server-storage",
+    "source": "https://www.openstack.org/brand/openstack-logo/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "openvpn",
+    "title": "OpenVPN",
+    "category": "network",
+    "source": "https://openvpn.net",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "openwrt",
+    "title": "OpenWrt",
+    "category": "devices-and-iot",
+    "source": "https://openwrt.org/docs/guide-graphic-designer/openwrt-logo",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "opera",
+    "title": "Opera",
+    "category": "business-software",
+    "source": "https://brand.opera.com/1472-2/opera-logos/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "opnsense",
+    "title": "OPNsense",
+    "category": "network",
+    "source": "https://github.com/opnsense/core/blob/f4b69b9b565d2747eb40d7d23e060f4a3c81a071/src/opnsense/www/themes/opnsense/build/images/icon-logo.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "ovh",
+    "title": "OVH",
+    "category": "cloud",
+    "source": "https://www.ovh.com/ca/en/newsroom/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "owncloud",
+    "title": "ownCloud",
+    "category": "server-storage",
+    "source": "https://owncloud.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "paloaltonetworks",
+    "title": "Palo Alto Networks",
+    "category": "network",
+    "source": "https://www.paloaltonetworks.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "pandoc",
+    "title": "Pandoc",
+    "category": "business-software",
+    "source": "https://github.com/tarleb/pandoc-logo/blob/1c547bbfaefa7e842c67e617775a44bc2342db8e/pandoc.svg",
+    "license": {
+      "type": "CC-BY-SA-4.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "pfsense",
+    "title": "pfSense",
+    "category": "network",
+    "source": "https://www.pfsense.org",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "philipshue",
+    "title": "Philips Hue",
+    "category": "devices-and-iot",
+    "source": "https://www.philips-hue.com/en-us/support/faq",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "php",
+    "title": "PHP",
+    "category": "development",
+    "source": "https://php.net/download-logos.php",
+    "license": {
+      "type": "CC-BY-SA-4.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "phpstorm",
+    "title": "PhpStorm",
+    "category": "development",
+    "source": "https://www.jetbrains.com/company/brand/logos/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "pihole",
+    "title": "Pi-hole",
+    "category": "smart-home",
+    "source": "https://docs.pi-hole.net",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "pinboard",
+    "title": "Pinboard",
+    "category": "business-software",
+    "source": "https://commons.wikimedia.org/wiki/File:Feedbin-Icon-share-pinboard.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "plex",
+    "title": "Plex",
+    "category": "software",
+    "source": "https://brand.plex.tv",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "portainer",
+    "title": "Portainer",
+    "category": "server-storage",
+    "source": "https://www.portainer.io",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "postcss",
+    "title": "PostCSS",
+    "category": "development",
+    "source": "https://postcss.org",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "postgresql",
+    "title": "PostgreSQL",
+    "category": "software",
+    "source": "https://wiki.postgresql.org/wiki/Logo",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "preact",
+    "title": "Preact",
+    "category": "development",
+    "source": "https://preactjs.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "prettier",
+    "title": "Prettier",
+    "category": "development",
+    "source": "https://github.com/prettier/prettier-logo/blob/06997b307e0608ebee2044dafa0b9429d6b5a103/images/prettier-icon-clean-centred.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "prisma",
+    "title": "Prisma",
+    "category": "development",
+    "source": "https://github.com/prisma/presskit/tree/4bcb64181f266723439d955d60afa1c55fefa715",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "prometheus",
+    "title": "Prometheus",
+    "category": "software",
+    "source": "https://prometheus.io",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "proton",
+    "title": "Proton",
+    "category": "security",
+    "source": "https://proton.me/media/kit",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "protonmail",
+    "title": "Proton Mail",
+    "category": "business-software",
+    "source": "https://proton.me/media/kit",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "protonvpn",
+    "title": "Proton VPN",
+    "category": "business-software",
+    "source": "https://proton.me/media/kit",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "proxmox",
+    "title": "Proxmox",
+    "category": "server-storage",
+    "source": "https://www.proxmox.com/en/news/media-kit",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "pulumi",
+    "title": "Pulumi",
+    "category": "infrastructure",
+    "source": "https://www.pulumi.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "pycharm",
+    "title": "PyCharm",
+    "category": "development",
+    "source": "https://www.jetbrains.com/company/brand/logos/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "pypi",
+    "title": "PyPI",
+    "category": "development",
+    "source": "https://pypi.org",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "python",
+    "title": "Python",
+    "category": "development",
+    "source": "https://www.python.org/community/logos/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "pytorch",
+    "title": "PyTorch",
+    "category": "development",
+    "source": "https://github.com/pytorch/pytorch.github.io/blob/8f083bd12192ca12d5e1c1f3d236f4831d823d8f/assets/images/logo.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "qgis",
+    "title": "QGIS",
+    "category": "business-software",
+    "source": "https://www.qgis.org/en/site/getinvolved/styleguide.html",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "qnap",
+    "title": "QNAP",
+    "category": "server-storage",
+    "source": "https://marketing.qnap.com/resource/qnap-logo-k100",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "qt",
+    "title": "Qt",
+    "category": "development",
+    "source": "https://www.qt.io",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "rabbitmq",
+    "title": "RabbitMQ",
+    "category": "infrastructure",
+    "source": "https://www.rabbitmq.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "raspberrypi",
+    "title": "Raspberry Pi",
+    "category": "server-storage",
+    "source": "https://www.raspberrypi.org/trademark-rules",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "rclone",
+    "title": "Rclone",
+    "category": "business-software",
+    "source": "https://github.com/rclone/rclone/blob/8f1c309c8149a734ccc3a0d2ce185b936dbe783a/graphics/logo/svg/logo_symbol_color.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "react",
+    "title": "React",
+    "category": "development",
+    "source": "https://github.com/facebook/create-react-app/blob/282c03f9525fdf8061ffa1ec50dce89296d916bd/test/fixtures/relative-paths/src/logo.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "reactquery",
+    "title": "React Query",
+    "category": "development",
+    "source": "https://github.com/tannerlinsley/react-query/blob/9b5d18cd47a4c1454d6c8dd0f38280641c1dd5dd/docs/src/images/emblem-light.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "redhat",
+    "title": "Red Hat",
+    "category": "server-storage",
+    "source": "https://www.redhat.com/en/about/brand/new-brand/details",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "redis",
+    "title": "Redis",
+    "category": "software",
+    "source": "https://redis.io/brand-guidelines",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "redux",
+    "title": "Redux",
+    "category": "development",
+    "source": "https://github.com/reduxjs/redux/blob/abb5f892f7e46849e5ca9bc13e75cfbc944a71b6/logo/logo.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "rockylinux",
+    "title": "Rocky Linux",
+    "category": "server-storage",
+    "source": "https://github.com/rocky-linux/branding/blob/94e97dd30b87d909cc4f6a6838a2926f77f9ac47/logo/src/icon-black.svg",
+    "license": {
+      "type": "CC-BY-SA-4.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "ruby",
+    "title": "Ruby",
+    "category": "development",
+    "source": "https://www.ruby-lang.org/en/about/logo/",
+    "license": {
+      "type": "CC-BY-SA-2.5"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "rubyonrails",
+    "title": "Ruby on Rails",
+    "category": "development",
+    "source": "https://github.com/simple-icons/simple-icons/issues/9619#issuecomment-1735150580",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "rust",
+    "title": "Rust",
+    "category": "development",
+    "source": "https://www.rust-lang.org",
+    "license": {
+      "type": "CC-BY-SA-4.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "rustdesk",
+    "title": "RustDesk",
+    "category": "software",
+    "source": "https://github.com/rustdesk/rustdesk/blob/80857c22c9ee1578b4329aec3250c3e6f285a7d2/res/logo.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "samsung",
+    "title": "Samsung",
+    "category": "hardware",
+    "source": "https://www.samsung.com/us/about-us/brand-identity/logo/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "sass",
+    "title": "Sass",
+    "category": "development",
+    "source": "https://sass-lang.com/styleguide/brand",
+    "license": {
+      "type": "CC-BY-NC-SA-3.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "scala",
+    "title": "Scala",
+    "category": "development",
+    "source": "https://www.scala-lang.org",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "selenium",
+    "title": "Selenium",
+    "category": "development",
+    "source": "https://github.com/SeleniumHQ/heroku-selenium/blob/2f66891ba030d3aa1f36ab1748c52ba4fb4e057d/selenium-green.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "sentry",
+    "title": "Sentry",
+    "category": "infrastructure",
+    "source": "https://sentry.io/branding/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "serverless",
+    "title": "Serverless",
+    "category": "infrastructure",
+    "source": "https://serverless.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "shadcnui",
+    "title": "shadcn/ui",
+    "category": "development",
+    "source": "https://ui.shadcn.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "shelly",
+    "title": "Shelly",
+    "category": "smart-home",
+    "source": "https://shelly.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "siemens",
+    "title": "Siemens",
+    "category": "devices-and-iot",
+    "source": "https://siemens.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "signal",
+    "title": "Signal",
+    "category": "business-software",
+    "source": "https://signal.org/brand",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "sketch",
+    "title": "Sketch",
+    "category": "business-software",
+    "source": "https://www.sketch.com/about-us/#press",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "solidity",
+    "title": "Solidity",
+    "category": "development",
+    "source": "https://docs.soliditylang.org/en/v0.8.6/brand-guide.html",
+    "license": {
+      "type": "CC-BY-4.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "sonos",
+    "title": "Sonos",
+    "category": "smart-home",
+    "source": "https://www.sonos.com/en-gb/home",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "spotify",
+    "title": "Spotify",
+    "category": "business-software",
+    "source": "https://developer.spotify.com/documentation/general/design-and-branding/#using-our-logo",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "spring",
+    "title": "Spring",
+    "category": "development",
+    "source": "https://spring.io/trademarks",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "sqlite",
+    "title": "SQLite",
+    "category": "infrastructure",
+    "source": "https://github.com/sqlite/sqlite/blob/43e862723ec680542ca6f608f9963c0993dd7324/art/sqlite370.eps",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "steam",
+    "title": "Steam",
+    "category": "business-software",
+    "source": "https://partner.steamgames.com/doc/marketing/branding",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "supabase",
+    "title": "Supabase",
+    "category": "infrastructure",
+    "source": "https://github.com/supabase/supabase/blob/4031a7549f5d46da7bc79c01d56be4177dc7c114/packages/common/assets/images/supabase-logo-wordmark--light.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "svelte",
+    "title": "Svelte",
+    "category": "development",
+    "source": "https://github.com/sveltejs/branding/blob/c4dfca6743572087a6aef0e109ffe3d95596e86a/svelte-logo.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "swift",
+    "title": "Swift",
+    "category": "development",
+    "source": "https://developer.apple.com/swift/resources/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "symfony",
+    "title": "Symfony",
+    "category": "development",
+    "source": "https://symfony.com/logo",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "synology",
+    "title": "Synology",
+    "category": "server-storage",
+    "source": "https://www.synology.com/en-global/company/branding",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "tailscale",
+    "title": "Tailscale",
+    "category": "network",
+    "source": "https://tailscale.com/press",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "tasmota",
+    "title": "Tasmota",
+    "category": "smart-home",
+    "source": "https://github.com/tasmota/docs/blob/f9ad71612681d85f3b21406c7defa86b3eaa6bb9/docs/images/symbol.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "teamviewer",
+    "title": "TeamViewer",
+    "category": "software",
+    "source": "https://www.teamviewer.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "telegram",
+    "title": "Telegram",
+    "category": "business-software",
+    "source": "https://telegram.org/tour/screenshots",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "tensorflow",
+    "title": "TensorFlow",
+    "category": "development",
+    "source": "https://www.tensorflow.org",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "terraform",
+    "title": "Terraform",
+    "category": "software",
+    "source": "https://www.hashicorp.com/brand",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "thanos",
+    "title": "Thanos",
+    "category": "infrastructure",
+    "source": "https://thanos.io",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "thunderbird",
+    "title": "Thunderbird",
+    "category": "business-software",
+    "source": "https://design.thunderbird.net/resources/logo",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "todoist",
+    "title": "Todoist",
+    "category": "business-software",
+    "source": "https://doist.com/press",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "traefikproxy",
+    "title": "Traefik Proxy",
+    "category": "software",
+    "source": "https://traefik.io/traefik",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "trello",
+    "title": "Trello",
+    "category": "business-software",
+    "source": "https://atlassian.design/resources/logo-library",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "truenas",
+    "title": "TrueNAS",
+    "category": "server-storage",
+    "source": "https://www.truenas.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "typescript",
+    "title": "TypeScript",
+    "category": "development",
+    "source": "https://www.typescriptlang.org/branding",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "ubiquiti",
+    "title": "Ubiquiti",
+    "category": "network",
+    "source": "https://www.ui.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "ubisoft",
+    "title": "Ubisoft",
+    "category": "devices-and-iot",
+    "source": "https://www.ubisoft.com/en-US/company/overview.aspx",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "ubuntu",
+    "title": "Ubuntu",
+    "category": "server-storage",
+    "source": "https://design.ubuntu.com/resources",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "unraid",
+    "title": "Unraid",
+    "category": "server-storage",
+    "source": "https://unraid.net",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "vaultwarden",
+    "title": "Vaultwarden",
+    "category": "security",
+    "source": "https://github.com/dani-garcia/vaultwarden/blob/44e9e1a58ed37bf4b352bb499fd3e97adcd3b26b/resources/vaultwarden-icon.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "vercel",
+    "title": "Vercel",
+    "category": "infrastructure",
+    "source": "https://vercel.com/geist/brands",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "virtualbox",
+    "title": "VirtualBox",
+    "category": "server-storage",
+    "source": "https://www.virtualbox.org/svn/vbox/trunk/src/VBox/Artwork/OSE",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "vite",
+    "title": "Vite",
+    "category": "development",
+    "source": "https://github.com/voidzero-dev/community-design-resources/blob/55902097229cf01cf2a4ceb376f992f5cf306756/brand-assets/vite/vite-icon-color-bracketless.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "vitest",
+    "title": "Vitest",
+    "category": "development",
+    "source": "https://github.com/voidzero-dev/community-design-resources/blob/55902097229cf01cf2a4ceb376f992f5cf306756/brand-assets/vitest/vitest-icon-color-bracketless.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "vmware",
+    "title": "VMware",
+    "category": "server-storage",
+    "source": "https://myvmware.workspaceair.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "vultr",
+    "title": "Vultr",
+    "category": "cloud",
+    "source": "https://www.vultr.com/company/brand-assets",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "webmin",
+    "title": "Webmin",
+    "category": "infrastructure",
+    "source": "https://github.com/webmin/webmin/blob/84d2d3d17f638a43939220f78b83bfefbae37f76/images/webmin-blue.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "webpack",
+    "title": "Webpack",
+    "category": "development",
+    "source": "https://webpack.js.org/branding",
+    "license": {
+      "type": "custom",
+      "url": "https://js.foundation/about/governance/trademark-policy"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "webstorm",
+    "title": "WebStorm",
+    "category": "development",
+    "source": "https://www.jetbrains.com/company/brand/logos",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "wetransfer",
+    "title": "WeTransfer",
+    "category": "business-software",
+    "source": "https://wetransfer.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "whatsapp",
+    "title": "WhatsApp",
+    "category": "business-software",
+    "source": "https://about.meta.com/brand/resources/whatsapp/whatsapp-brand",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "wikipedia",
+    "title": "Wikipedia",
+    "category": "business-software",
+    "source": "https://commons.wikimedia.org/wiki/File:Wikipedia-logo-v2.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "wireguard",
+    "title": "WireGuard",
+    "category": "network",
+    "source": "https://www.wireguard.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "wireshark",
+    "title": "Wireshark",
+    "category": "security",
+    "source": "https://gitlab.com/wanduow/wireshark/-/blob/cd5539b0f76975474869984a9d2f0fce29d5c21e/image/wsicon.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "wordpress",
+    "title": "WordPress",
+    "category": "software",
+    "source": "https://wordpress.org/about/logos",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "xiaomi",
+    "title": "Xiaomi",
+    "category": "devices-and-iot",
+    "source": "https://www.mi.com/global",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "yarn",
+    "title": "Yarn",
+    "category": "development",
+    "source": "https://github.com/yarnpkg/assets/blob/76d30ca2aebed5b73ea8131d972218fb860bd32d/yarn-kitten-circle.svg",
+    "license": {
+      "type": "CC-BY-4.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "youtube",
+    "title": "YouTube",
+    "category": "business-software",
+    "source": "https://www.youtube.com/howyoutubeworks/resources/brand-resources/#logos-icons-and-colors",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "yubico",
+    "title": "Yubico",
+    "category": "security",
+    "source": "https://www.yubico.com/wp-content/themes/coronado/img/icon.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "zerotier",
+    "title": "ZeroTier",
+    "category": "network",
+    "source": "https://www.zerotier.com",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "zig",
+    "title": "Zig",
+    "category": "development",
+    "source": "https://github.com/ziglang/logo/blob/6446ba8e37a0651da720d8869e1ce9264fa0c0b9/zig-mark.svg",
+    "license": {
+      "type": "CC-BY-SA-4.0"
+    },
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "zigbee",
+    "title": "Zigbee",
+    "category": "smart-home",
+    "source": "https://csa-iot.org/all-solutions/zigbee",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "zigbee2mqtt",
+    "title": "Zigbee2MQTT",
+    "category": "smart-home",
+    "source": "https://github.com/Koenkk/zigbee2mqtt/blob/434981b567122c745c6a5228cd89b74694b15e4c/images/logo_vector.svg",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "brands",
+    "slug": "zoom",
+    "title": "Zoom",
+    "category": "software",
+    "source": "https://brand.zoom.us/media-library/",
+    "license": null,
+    "upstream": "simple-icons@16.41.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "access-point",
+    "title": "access point",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "backup",
+    "title": "backup",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "camera",
+    "title": "camera",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "certificate",
+    "title": "certificate",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "cloud",
+    "title": "cloud",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "database",
+    "title": "database",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "documentation",
+    "title": "documentation",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "domain",
+    "title": "domain",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "email",
+    "title": "email",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "firewall",
+    "title": "firewall",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "laptop",
+    "title": "laptop",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "mobile-device",
+    "title": "mobile device",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "nas",
+    "title": "nas",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "other",
+    "title": "other",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "power-supply",
+    "title": "power supply",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "printer",
+    "title": "printer",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "recorder",
+    "title": "recorder",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "remote-access",
+    "title": "remote access",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "router",
+    "title": "router",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "server",
+    "title": "server",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "service-account",
+    "title": "service account",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "smart-home",
+    "title": "smart home",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "software",
+    "title": "software",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "software-license",
+    "title": "software license",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "ssh-key",
+    "title": "ssh key",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "switch",
+    "title": "switch",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "telephone",
+    "title": "telephone",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "ups",
+    "title": "ups",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "user",
+    "title": "user",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "virtual-machine",
+    "title": "virtual machine",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "vpn",
+    "title": "vpn",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "wifi",
+    "title": "wifi",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "workstation",
+    "title": "workstation",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  },
+  {
+    "kind": "generic",
+    "slug": "zigbee",
+    "title": "zigbee",
+    "category": "generic",
+    "source": "https://lucide.dev/icons/",
+    "license": {
+      "type": "ISC",
+      "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+    },
+    "upstream": "lucide-static@0.577.0"
+  }
+]
