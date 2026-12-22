@@ -4,9 +4,8 @@ on:
   push:
     branches: [main]
     paths:
-      - 'catalog/brands.json'
-      - 'catalog/generic.json'
-      - 'scripts/build.mjs'
+      - 'build.mjs'
+      - 'generic.json'
       - 'package.json'
       - 'package-lock.json'
       - '.github/workflows/update-icons.yml'
@@ -28,17 +27,18 @@ jobs:
           cache: npm
       - name: Update source packages on schedule
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        run: npm update simple-icons lucide-static
+        run: npm install --save-exact simple-icons@latest lucide-static@latest
       - name: Install dependencies
         run: npm ci
-      - name: Generate SVG and PNG assets
+      - name: Generate PNG assets
         run: npm run build
-      - name: Commit changed assets
+      - name: Remove old layout and commit changed assets
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add icons catalog/generated.json package-lock.json
+          git rm -r --ignore-unmatch icons catalog scripts
+          git add -A
           if ! git diff --cached --quiet; then
-            git commit -m 'Update KeePass icons'
+            git commit -m 'Update flat icon collection'
             git push
           fi

@@ -1,68 +1,55 @@
-# KeePass IT Icons
+# KeePass Icons Collection
 
-Icons für IT-Dokumentation und Passwort-Einträge: Hersteller, Software, Server,
-Netzwerk, Sicherheit und Smart Home. Die Sammlung enthält **318 ausgewählte
-Marken** und **34 allgemeine IT-Symbole**. Für jedes Symbol liegen SVG sowie
-transparente PNG-Dateien in **16, 32, 64 und 128 px** vor.
+An icon collection for KeePass and other password managers. It covers popular
+services, apps, platforms, and devices across many topics, plus a small set of
+generic icons for servers, networks, licenses, and other common entries.
 
-> [!NOTE]
-> Der Katalog basiert auf `simple-icons@16.41.0` und `lucide-static@0.577.0`
-> (Stand: 22.12.2026). Eine wöchentliche GitHub Action prüft neue passende
-> Versionen und erzeugt die Dateien erneut. Der Katalog nennt die Quelle und
-> eine eventuell vorhandene Einzellizenz pro Markenicon.
+The repository contains **one flat folder per PNG size**:
 
-## Herunterladen und in KeePass verwenden
+| Folder | Intended use |
+| --- | --- |
+| [`16x16`](16x16/) | Compact desktop lists |
+| [`32x32`](32x32/) | Desktop and high-density displays |
+| [`64x64`](64x64/) | Larger mobile displays |
+| [`128x128`](128x128/) | High-density mobile displays |
 
-1. Über **Code → Download ZIP** das Repository herunterladen und entpacken.
-2. Unter `icons/brands/<name>/` oder `icons/generic/<name>/` ein Symbol wählen.
-3. In **KeePass 2** den Eintrag öffnen, oben rechts auf sein Icon klicken und
-   über **Hinzufügen** beispielsweise `<name>-32.png` importieren.
-4. Für Vorlagen eine Gruppe anlegen und unter **Datei → Datenbankeinstellungen
-   → Erweitert** als Vorlagengruppe festlegen. Vorlagen können eigene Icons,
-   Zusatzfelder und typische Benutzernamen enthalten.
+Every available icon appears directly in each size folder, without category or
+per-icon subfolders. The same filename identifies an icon across all four
+sizes. Generic symbols use the `generic-` prefix.
 
-Die Dateien liegen direkt im Repository. Auf einem PC reichen meist 16 oder
-32 px; auf hochauflösenden Displays können 64 oder 128 px besser aussehen.
+## Use in KeePass
 
-## Beispiele
+1. Select **Code → Download ZIP** and extract the archive.
+2. Open one of the four size folders and pick a PNG, such as
+   `32x32/ubiquiti.png` or `32x32/generic-server.png`.
+3. In KeePass 2, edit an entry, click its icon, and choose **Add** to import
+   the PNG. Assign the icon to the entry or to a reusable entry template.
 
-| Zweck | Pfad | Mögliche Zusatzfelder in KeePass |
-| --- | --- | --- |
-| Windows-/Linux-Server | `icons/generic/server/` | Hostname, IP, Standort, Betriebssystem, RDP/SSH, iLO |
-| Switch/Firewall | `icons/generic/switch/`, `icons/generic/firewall/` | Management-IP, Modell, Seriennummer, VLAN |
-| Softwarelizenz | `icons/generic/software-license/` | Produkt, Version, Lizenzschlüssel, Ablaufdatum |
-| UniFi, Synology, Proxmox | `icons/brands/ubiquiti/`, `icons/brands/synology/`, `icons/brands/proxmox/` | URL, Benutzer, Standort |
+The [catalog](catalog.json) lists the title, filename, original source, source
+package version, and any individual license data supplied by the source.
 
-**Ein Eintrag pro Konto/Zugang** ist meist übersichtlicher als ein einziger
-Eintrag mit allen Passwörtern eines Geräts. Gemeinsame Gerätedaten können im
-Titel, in Zusatzfeldern oder in einer eigenen Dokumentation stehen.
+## Sources and updates
 
-## Katalog erweitern
+- Brand icons come from [Simple Icons](https://simpleicons.org/). This project
+  includes every icon in the pinned package version, rather than a fixed
+  selection of IT products.
+- Generic symbols come from [Lucide](https://lucide.dev/) and are distributed
+  under its ISC license. Their mappings are in [`generic.json`](generic.json).
+- The [generator](build.mjs) creates transparent PNGs in all four sizes.
+- A [weekly GitHub Action](.github/workflows/update-icons.yml) checks the
+  latest source packages, regenerates the PNGs, and commits any changes.
 
-- `catalog/brands.json`: ausgewählte Slugs aus [Simple Icons](https://simpleicons.org/).
-- `catalog/generic.json`: Namen und [Lucide](https://lucide.dev/)-Icon-Namen.
-- `catalog/generated.json`: maschinenlesbarer Katalog mit Originalquelle,
-  Paketversion und, soweit upstream angegeben, Einzellizenz.
-- `catalog/missing-requested.json`: häufig gewünschte Hersteller, für die
-  diese Quelle derzeit kein Icon liefert. Insbesondere Hikvision und Mobotix
-  werden daher **nicht** durch ein fremdes oder erfundenes Logo ersetzt.
+To reproduce the checked-in icons locally, run `npm ci && npm run build` with
+Node.js 24. The exact upstream versions are recorded in `package-lock.json`
+and `catalog.json`.
 
-Zum Bauen: `npm ci && npm run build`. `npm run build:all` erzeugt optional
-alle im aktuell installierten Simple-Icons-Paket vorhandenen Marken; das
-überschreibt den lokalen `icons/`-Ordner und den generierten Katalog. Für eine
-gezielte Ergänzung einen verfügbaren Slug zu `catalog/brands.json` hinzufügen
-und `npm run build` ausführen.
+## Rights
 
-## Quellen und Rechte
+The generator and the generic icon selection are covered by the
+[ISC license](LICENSE). Lucide's icons are ISC licensed. Brand logos remain
+subject to their respective owners' rights and usage guidelines. The Simple
+Icons project license does not grant trademark rights for every included
+brand; check the individual source and license information for your use case.
+This project is not affiliated with the brands represented here.
 
-Der Generator und die Auswahlkataloge stehen unter der [ISC-Lizenz](LICENSE).
-Die allgemeinen Symbole stammen aus [Lucide](https://github.com/lucide-icons/lucide)
-(ISC). Die Hersteller-SVGs stammen aus [Simple Icons](https://github.com/simple-icons/simple-icons).
-Die Rechte und Markenhinweise der jeweiligen Hersteller bleiben unberührt;
-die Lizenz von Simple Icons allein erteilt keine Markenrechte für alle
-enthaltenen Logos. Vor einer Weiterverwendung außerhalb des eigenen
-Passwortmanagers die Einzellizenz und Markenrichtlinien prüfen. Dieses
-Repository steht mit den Markeninhabern nicht in Verbindung.
-
-Diese Sammlung ist eigenständig und enthält keine Dateien aus
-`Rhodney/keepass-icons`.
+No assets from `Rhodney/keepass-icons` are included.
